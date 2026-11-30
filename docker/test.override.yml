@@ -12,6 +12,8 @@ services:
     environment:
       - DEBUG=True
       - DJANGO_TEST_SERVER=True
+    ports:
+      - "8001:8001"
 
   daphne:
     image: intelowlproject/intelowl:test
